@@ -1,0 +1,7 @@
+{
+  "order": ["base", "work"],
+  "fragments": [
+    { "name": "base", "path": "fragments/10-base.conf" },
+    { "name": "work", "path": "fragments/20-work.conf" }
+  ]
+}
